@@ -18,6 +18,16 @@
 
 <br />
 
+### :small_orange_diamond: The results on Load a graph: <br />
+![](https://user-images.githubusercontent.com/93945532/147615760-423df24e-f5dc-4fff-aeaf-4a61da841350.png)
+
+<br />
+
+### :small_orange_diamond: The results on Save a graph: <br />
+![](https://user-images.githubusercontent.com/93945532/147615840-058e43e3-dd5a-4d41-922b-2cb1e6f5f772.png)
+
+<br />
+
 #### **Computer specifications:** <br />
 
 * OS: windows 10 64bit <br />
